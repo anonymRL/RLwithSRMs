@@ -1,0 +1,2 @@
+class UnsatException(Exception):
+    pass
